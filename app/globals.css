@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom smooth scrolling */
+html {
+   scroll-behavior: smooth;
+}
+
+/* Ensure WhatsApp icon color stays consistent */
+.whatsapp-icon {
+   color: #25D366;
+}
+
+/* Custom focus styles for accessibility */
+@layer base {
+
+   button:focus-visible,
+   a:focus-visible {
+      @apply outline-2 outline-offset-2 outline-primary-500;
+   }
+}
